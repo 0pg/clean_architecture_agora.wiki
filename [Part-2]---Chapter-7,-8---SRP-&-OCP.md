@@ -88,9 +88,7 @@
 
 - 다음의 정신나간 그림을 봐.
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="7Yr6ECi"><a href="https://imgur.com/7Yr6ECi">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
-
-![Imgur](https://imgur.com/7Yr6ECi)
+![crazy-image-1](https://i.imgur.com/7Yr6ECi.png)
 
 - 위의 그림이 도대체 뭣에 쓰는 것인고... 할 수도 있는데 한번 설명을 해볼게.
 - 재무재표를 웹 페이지로 보여주는 시스템이 있어. 즉 원래는 재무재표를 웹으로 볼 수 있게만 하는 시스템인거지.
