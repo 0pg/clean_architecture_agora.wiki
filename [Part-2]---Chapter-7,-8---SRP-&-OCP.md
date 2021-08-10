@@ -88,7 +88,7 @@
 
 - 다음의 정신나간 그림을 봐.
 
-![components](</var/folders/h5/dc_3jfd155xbq5h_28lxlzy80000gn/T/TemporaryItems/(A\ Document\ Being\ Saved\ By\ screencaptureui\ 17)/Screen\ Shot\ 2021-08-10\ at\ 9.35.03\ AM.png>)
+![Imgur](https://imgur.com/7Yr6ECi)
 
 - 위의 그림이 도대체 뭣에 쓰는 것인고... 할 수도 있는데 한번 설명을 해볼게.
 - 재무재표를 웹 페이지로 보여주는 시스템이 있어. 즉 원래는 재무재표를 웹으로 볼 수 있게만 하는 시스템인거지.
