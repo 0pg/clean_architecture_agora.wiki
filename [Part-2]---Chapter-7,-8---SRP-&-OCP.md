@@ -152,4 +152,3 @@
 - 이게 없으면 `Controller`는 `FinancialEntities`에 대해 추이 종속성(transitive dependency)를 가지게 돼.
 - 이 경우, 소프트웨어 엔티티는 자신이 직접 사용하지 않는 요소에는 절대 의존해선 안된다는 원칙을 위반하게 돼.
 - 예를 들어, `FinancialEntities`가 변경되면 `Controller` 컴포넌트 전체에 영향을 미치는거지.
--
