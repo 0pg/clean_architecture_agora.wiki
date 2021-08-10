@@ -1,7 +1,9 @@
 Welcome to the clean_architecture_agora wiki!
 
-## Part.1
+### Part.1
 - [Chapter 1,2](https://github.com/0pg/clean_architecture_agora/wiki)
+
+### Part.2
 - [Chapter 3](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-2%5D-Chapter-3---Programming-Paradigm)
 - [Chapter 4](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-2%5D-Chapter-4---Structural-Programming)
 - [Chapter 5,6](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-2%5D---Chapter-5,-6---OOP-&-FP)
