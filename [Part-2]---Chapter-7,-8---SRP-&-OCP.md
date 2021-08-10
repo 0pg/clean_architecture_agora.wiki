@@ -88,6 +88,8 @@
 
 - 다음의 정신나간 그림을 봐.
 
+<blockquote class="imgur-embed-pub" lang="en" data-id="7Yr6ECi"><a href="https://imgur.com/7Yr6ECi">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+
 ![Imgur](https://imgur.com/7Yr6ECi)
 
 - 위의 그림이 도대체 뭣에 쓰는 것인고... 할 수도 있는데 한번 설명을 해볼게.
