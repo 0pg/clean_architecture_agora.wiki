@@ -103,7 +103,7 @@
 - 시스템에 SRP를 적용해서 설계해보면, 먼저 재무 데이터를 분석하는 재무 분석기가 있고, 그 분석기는 보고서용 재무 데이터를 만들며, 최종적으로 우리는 웹 혹은 프린터로 출력할 수 있어.
 - 다음과 같이 되는거야.
 
-![applying-srp](</var/folders/h5/dc_3jfd155xbq5h_28lxlzy80000gn/T/TemporaryItems/(A\ Document\ Being\ Saved\ By\ screencaptureui\ 18)/Screen\ Shot\ 2021-08-10\ at\ 10.08.14\ AM.png>)
+![applying-srp](https://imgur.com/wShxSGs.png)
 
 - 여기서 중요한 것은 보고서 생산이 두 개의 책임으로 분리된다는 거야.
 - 보고서용 데이터를 생산하는 것, 그리고 그것을 출력하는 것.
@@ -111,7 +111,7 @@
 - 이 책임을 우리는 하나의 컴포넌트로 감싸는 거야.
 - 정신나간 그림을 한번더 보자.
 
-![components](</var/folders/h5/dc_3jfd155xbq5h_28lxlzy80000gn/T/TemporaryItems/(A\ Document\ Being\ Saved\ By\ screencaptureui\ 17)/Screen\ Shot\ 2021-08-10\ at\ 9.35.03\ AM.png>)
+![crazy-image-1](https://i.imgur.com/7Yr6ECi.png)
 
 - 여기서 `Controller`, `Interactor`, `Database`, `Screen Presenter`, `Print Presenter` 등이 각각 하나의 컴포넌트야. 즉 서로 간섭을 미치지 않는 단위인 것이지.
   - `<I>`는 인터페이스, `<DS>`는 데이터 구조.
@@ -121,7 +121,7 @@
 - 예를 들어, A 컴포넌트에서 발생한 변경이 B 컴포넌트에 미치지 않게 하려면 A -> B 여야 한다는 거야. 이 경우 A 컴포넌트는 B 컴포넌트에 의존하는 거야.
 - 다음 컴포넌트 중심의 관계도를 보자.
 
-![component-relation](</Users/dan.kim/Desktop/Screen\ Shot\ 2021-08-10\ at\ 10.16.11\ AM.png>)
+![component-relation](https://imgur.com/vKnbJWW.png)
 
 - 아까 정신나간 것보다는 조금 낫지?
 - 이 그림에서 예를 들어볼게.
