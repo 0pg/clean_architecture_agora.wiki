@@ -11,7 +11,7 @@ Welcome to the clean_architecture_agora wiki!
 ### Part 3
 - [Chapter 7,8](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-2%5D---Chapter-7,-8---SRP-&-OCP)
 - [Chapter 9,10](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-3%5D-Chapter-9,-10-LSP-&-ISP)
-- [Chapter 11](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-3%5D-Chapter-11.-DIP)
+- [Chapter 11](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-3%5D-Chapter-11-DIP)
 
 ### Part 4
-- [Chapter 12](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-4%5D-Chapter-12.-Component)
+- [Chapter 12](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-4%5D-Chapter-12-Component)
