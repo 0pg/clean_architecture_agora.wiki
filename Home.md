@@ -15,4 +15,4 @@ Welcome to the clean_architecture_agora wiki!
 
 ### Part 4
 - [Chapter 12](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-4%5D-Chapter-12-Component)
-- [Chapter 13,14](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-4%5D-Chapter-13,-14-cohesion-&-coupling)
+- [Chapter 13,14](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-4%5D-Chapter-13,-14-Component's-cohesion-&-coupling)
