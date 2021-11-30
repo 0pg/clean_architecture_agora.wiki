@@ -5,9 +5,8 @@
 - 테스트하기 어려운 행위와 테스트하기 쉬운 행위를 단위 테스트 작성자가 분리하기 쉽게 하는 방법.
 - 행위들을 두 개의 모듈 혹은 클래스로 나눈다. 기본적인 본질만 남기고 테스트하기 어려운 행위를 모두 험블 객체로 옮긴다. 나머지 모듈에는 테스트하기 쉬운 행위를 옮긴다.
 
-![Screen Shot 2021-11-30 at 1.32.14 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7ce8b5e8-3ce1-4183-a1d7-af20e3e1e191/Screen_Shot_2021-11-30_at_1.32.14_PM.png)
+![image-humble](https://imgur.com/EbhAcdM.png)
 
-![image1](https://imgur.com/qYrtLkn.png)
 
 ### 프레젠터와 뷰
 
@@ -77,9 +76,9 @@
 ## 일차원 경계
 
 - 양방향 격리 상태를 유지하는 것은 비용이 많이 든다.
-- 전략 패턴을 활용해 경계로 확장하는 공간을 확보할 수 있다.
+- 전략 패턴(strategy pattern)을 활용해 경계로 확장하는 공간을 확보할 수 있다.
 
-![Screen Shot 2021-11-30 at 1.47.33 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e9b45869-79a9-4992-a1c3-a1c1d1786141/Screen_Shot_2021-11-30_at_1.47.33_PM.png)
+![image-strategy](https://imgur.com/qYrtLkn.png)
 
 - `ServiceBoundary` 를 `Client`가 사용하고, `ServiceImpl` 에 구현체가 있다.
 - 의존성 역전이 적용되었으나, 점선 화살표처럼 분리가 빠르게 붕괴될 수 있다.
