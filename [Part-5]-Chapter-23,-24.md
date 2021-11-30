@@ -7,6 +7,8 @@
 
 ![Screen Shot 2021-11-30 at 1.32.14 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7ce8b5e8-3ce1-4183-a1d7-af20e3e1e191/Screen_Shot_2021-11-30_at_1.32.14_PM.png)
 
+![image1](https://imgur.com/qYrtLkn.png)
+
 ### 프레젠터와 뷰
 
 - 뷰는 험블 객체이고 테스트하기 어려우므로, 객체에 포함된 코드를 가능한 간단하게 유지한다.
