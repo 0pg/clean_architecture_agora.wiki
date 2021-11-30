@@ -15,9 +15,7 @@
     - 뷰는 데이터를 화면으로 전달하는 간단한 일만 한다.
 - 프레젠터는 테스트하기 쉬운 객체다. 데이터를 받아 화면에 표현할 수 있는 포멧으로 만든다.
 
-![Screen Shot 2021-11-30 at 1.28.29 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b811ba06-a85a-405c-b717-4a00f3e9c7c6/Screen_Shot_2021-11-30_at_1.28.29_PM.png)
-
-
+![image-presenter](https://imgur.com/pbm0NCS.png)
 
 **예시**
 
@@ -90,7 +88,7 @@
 - 경계는 Facade 클래스로만 만든다.
 - 모든 서비스 클래스를 메서드 형태로 정의하여, 서비스 호출 발생시 해당 서비스 클래스로 호출을 전달한다.
 
-![Screen Shot 2021-11-30 at 1.49.46 PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/671850f1-933e-430d-835f-fdd24ad5bd44/Screen_Shot_2021-11-30_at_1.49.46_PM.png)
+![image-facade](https://imgur.com/HvVOVyA.png)
 
 - `Client` 는 서비스들에 대해 추이종속성을 가지게 된다. 서비스 클래스의 소스코드가 변경되면 클라이언트도 재컴파일해야 한다.
 
