@@ -10,10 +10,10 @@
 * 단순한 텍스트 기반의 게임을 생각해보자
 	* 아래와 같은 방법으로 입력 UI 의 언어 정책과, 상태를 저장할 데이터 저장소의 세부 규칙들을 핵심 비지니스 로직인 `GameRules` 로부터 분리할 수 있다
 
-[image:EF5E3B24-2905-4541-B93A-E3C2FE8150D6-6444-0000D542DAD9ADED/98917173-3A88-475B-A7B4-E2854F500C98.png]
+![](https://github.com/0pg/clean_architecture_agora/blob/main/resources/25-1.png)
 * 필요와 상황에 따라 아래와 같이 더 복잡한 아키텍처 경계를 정의할 수도 있다
 
-[image:9DC6104B-18D9-4F8B-A1AE-D68A84E8AD28-6444-0000D59B53080EB0/BC766BBB-E820-4701-8288-67FA36A1F46C.png]
+![](https://github.com/0pg/clean_architecture_agora/blob/main/resources/25-2.png)
 	* 점선으로 표현된 컴포넌트는 추상 컴포넌트를 의미함
 	* 점선으로 표현된 컴포넌트들과 의존성 흐름상 그 상위 컴포넌트 사이에는 다형적 `Boundary` 인터페이스가 존재할 수 있다
 		* 즉 위 다이어그램에서 점선으로 표현된 컴포넌트들이 아키텍처 경계가 될 수 있음
@@ -22,7 +22,7 @@
 
 * `Boundary` 인터페이스가 정의하는 API 는 의존성 흐름의 상위에 위치한 컴포넌트에 속함
 
-[image:8CF40CE3-B0F6-4887-8DDC-16DC8BCF7986-6444-0000D7F0D57B8BEC/B9C722FD-26A9-4B0F-B9F7-96715086CED6.png]
+![](https://github.com/0pg/clean_architecture_agora/blob/main/resources/25-3.png)
 * 이 경우 `Boundary` 인터페이스들은 각각 `GameRules`, `Language` 컴포넌트에 존재할 수 있음
 * 중앙을 가르는 점선은 데이터 흐름의 분리를 의미한다
 	* 왼쪽은 UI 입력으로부터 출력까지의 데이터 흐름, 오른쪽은 저장소로부터 읽고 써지는 데이터 흐름
@@ -31,12 +31,12 @@
 ## 흐름 분리하기
 * 시스템 구조가 복잡해질수록 컴포넌트 구조는 더 많은 데이터 흐름으로 분리될 수 있다
 * 모든 데이터 흐름이 하나로 모이는 곳이 언제나 최상위 컴포넌트인 것 만은 아니다
-[image:68FB6095-6B9E-41F7-9C8D-5568643DA070-6444-0000D8C85885B46C/5F4AED39-4D8A-419F-BCE7-2C8839813775.png]
+![](https://github.com/0pg/clean_architecture_agora/blob/main/resources/25-4.png)
 * 데이터의 흐름이 한곳으로 모이는 `MoveManagement` 컴포넌트의 상위 컴포넌트인 `PlayerManagement` 컴포넌트가 존재할 수 있다
 	* 플레이어의 움직임에 대한 정책을 가지고 있는 `MoveManagement` 와 플레이어의 전체 상태에 대한 정책을 가지고 있는 `PlayerManagement`
 
 * `MoveManagement`  와 `PlayerManagement` 사이 아키텍처 경계 만들기
-[image:F5C1EC67-362F-45C2-8F75-BC8D28D58E9E-6444-0000DB04ED512D2E/78A66371-84FB-498A-992A-E82B6CA89E28.png]
+![](https://github.com/0pg/clean_architecture_agora/blob/main/resources/25-5.png)
 * `MoveManagement` 와 `PlayerManagement` 는 서로 독립된 환경에 배포되어 실행될 수 있음
 	* 위 다이어그램은 `PlayerManagement` 이 `MoveManagement` 컴포넌트에 마이크로서비스 API 를 제공하는 형태
 
