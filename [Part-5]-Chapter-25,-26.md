@@ -11,11 +11,13 @@
 	* 아래와 같은 방법으로 입력 UI 의 언어 정책과, 상태를 저장할 데이터 저장소의 세부 규칙들을 핵심 비지니스 로직인 `GameRules` 로부터 분리할 수 있다
 
 ![](https://github.com/0pg/clean_architecture_agora/blob/main/resources/25-1.png)
+
 * 필요와 상황에 따라 아래와 같이 더 복잡한 아키텍처 경계를 정의할 수도 있다
 
 ![](https://github.com/0pg/clean_architecture_agora/blob/main/resources/25-2.png)
-	* 점선으로 표현된 컴포넌트는 추상 컴포넌트를 의미함
-	* 점선으로 표현된 컴포넌트들과 의존성 흐름상 그 상위 컴포넌트 사이에는 다형적 `Boundary` 인터페이스가 존재할 수 있다
+
+* 점선으로 표현된 컴포넌트는 추상 컴포넌트를 의미함
+* 점선으로 표현된 컴포넌트들과 의존성 흐름상 그 상위 컴포넌트 사이에는 다형적 `Boundary` 인터페이스가 존재할 수 있다
 		* 즉 위 다이어그램에서 점선으로 표현된 컴포넌트들이 아키텍처 경계가 될 수 있음
 > `또한 Language 에서 사용하고 GameRules 내부 코드에서 구현하는 다형적 Boundary 인터페이스도 발견할 수 있다` 
 > Input / Output boundary 를 분리하는 인터페이스를 가리키는 것이었음
