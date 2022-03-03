@@ -24,3 +24,7 @@ Welcome to the clean_architecture_agora wiki!
 - [Chapter 23,24](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-5%5D-Chapter-23,-24)
 - [Chapter 25,26](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-5%5D-Chapter-25,-26)
 - [Chapter 27,28](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-5%5D-Chapter-27,-28)
+- [Chapter 29](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-5%5D-Chapter-29)
+
+### Part 6
+- [Chapter 30](https://github.com/0pg/clean_architecture_agora/wiki/%5BPart-6%5D-Chapter-30)
